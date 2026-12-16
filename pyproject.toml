@@ -3,7 +3,7 @@ name = "sodakit"
 version = "0.2.0"
 description = "Python library that builds upon socrata library"
 authors = [
-    {name = "Dev Anand Anbarasu",email = "anand26dev@gmail.com"}
+    {name = "Dev Anand Anbarasu"}
 ]
 
 license = {text = "MIT"}
